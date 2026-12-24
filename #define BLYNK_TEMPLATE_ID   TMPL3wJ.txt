@@ -1,6 +1,6 @@
 #define BLYNK_TEMPLATE_ID   "TMPL3wJpvHn-L"
 #define BLYNK_TEMPLATE_NAME "Gas Detection System"
-#define BLYNK_AUTH_TOKEN    "aI4676FWIPkcXpM5ZSE_I0_VmKFY_bIP"
+#define BLYNK_AUTH_TOKEN    "TOKEN"
 
 #define BLYNK_PRINT Serial
 
